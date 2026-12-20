@@ -1,0 +1,89 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-vyshmarket}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_for_local_dev}
+      POSTGRES_DB: postgres
+    ports:
+      - "${POSTGRES_HOST_PORT:-5432}:5432"
+    restart: unless-stopped
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./deploy/postgres/init-databases.sql:/docker-entrypoint-initdb.d/01-init-databases.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-vyshmarket} -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-vyshmarket}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-change_me_for_local_dev}
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  orders-api:
+    build:
+      context: .
+      dockerfile: src/Orders/VyshMarket.Orders.Api/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Docker
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__OrdersDb: Host=postgres;Port=5432;Database=orders_db;Username=${POSTGRES_USER:-vyshmarket};Password=${POSTGRES_PASSWORD:-change_me_for_local_dev}
+      RabbitMq__Uri: amqp://${RABBITMQ_USER:-vyshmarket}:${RABBITMQ_PASSWORD:-change_me_for_local_dev}@rabbitmq:5672/
+    ports:
+      - "8081:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    restart: unless-stopped
+
+  payments-api:
+    build:
+      context: .
+      dockerfile: src/Payments/VyshMarket.Payments.Api/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Docker
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__PaymentsDb: Host=postgres;Port=5432;Database=payments_db;Username=${POSTGRES_USER:-vyshmarket};Password=${POSTGRES_PASSWORD:-change_me_for_local_dev}
+      RabbitMq__Uri: amqp://${RABBITMQ_USER:-vyshmarket}:${RABBITMQ_PASSWORD:-change_me_for_local_dev}@rabbitmq:5672/
+    ports:
+      - "8082:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    restart: unless-stopped
+
+  api-gateway:
+    build:
+      context: .
+      dockerfile: src/Gateway/VyshMarket.ApiGateway/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Docker
+      ASPNETCORE_URLS: http://+:8080
+    ports:
+      - "${GATEWAY_PORT:-8080}:8080"
+    depends_on:
+      - orders-api
+      - payments-api
+    restart: unless-stopped
+
+volumes:
+  postgres-data:
+  rabbitmq-data:

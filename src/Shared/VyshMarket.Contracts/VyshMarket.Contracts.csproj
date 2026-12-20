@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>VyshMarket.Contracts</AssemblyName>
+    <RootNamespace>VyshMarket.Contracts</RootNamespace>
+  </PropertyGroup>
+</Project>

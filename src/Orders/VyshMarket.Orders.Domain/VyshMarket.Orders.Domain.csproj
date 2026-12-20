@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>VyshMarket.Orders.Domain</AssemblyName>
+    <RootNamespace>VyshMarket.Orders.Domain</RootNamespace>
+  </PropertyGroup>
+</Project>
