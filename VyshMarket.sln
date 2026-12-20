@@ -1,0 +1,84 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Contracts", "src\Shared\VyshMarket.Contracts\VyshMarket.Contracts.csproj", "{DEEF8E2A-FB3C-5C55-AB2F-C4C094511CC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Messaging", "src\Shared\VyshMarket.Messaging\VyshMarket.Messaging.csproj", "{2D3EDBDD-9022-5D30-9E6D-F004227DD875}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Orders.Domain", "src\Orders\VyshMarket.Orders.Domain\VyshMarket.Orders.Domain.csproj", "{476E7B31-A7D9-5D90-A06D-F9264AD1AA0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Orders.Application", "src\Orders\VyshMarket.Orders.Application\VyshMarket.Orders.Application.csproj", "{682CE2D9-107D-5C06-B2FD-6BE22AAD2080}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Orders.Infrastructure", "src\Orders\VyshMarket.Orders.Infrastructure\VyshMarket.Orders.Infrastructure.csproj", "{D9BDEAC2-3B39-53B4-86B9-09FCDB762236}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Orders.Api", "src\Orders\VyshMarket.Orders.Api\VyshMarket.Orders.Api.csproj", "{38FDB963-0A9F-5FAC-B6B2-B7FA76425E9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Payments.Domain", "src\Payments\VyshMarket.Payments.Domain\VyshMarket.Payments.Domain.csproj", "{ABB880F4-07FE-59BA-91A7-AEF782777327}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Payments.Application", "src\Payments\VyshMarket.Payments.Application\VyshMarket.Payments.Application.csproj", "{87279AE1-2457-500B-82C0-5F8E47764496}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Payments.Infrastructure", "src\Payments\VyshMarket.Payments.Infrastructure\VyshMarket.Payments.Infrastructure.csproj", "{59D3F977-DEAE-54C2-A1EC-D144572514D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.Payments.Api", "src\Payments\VyshMarket.Payments.Api\VyshMarket.Payments.Api.csproj", "{60245E26-3FBE-5A1B-900B-E015BB34593D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.ApiGateway", "src\Gateway\VyshMarket.ApiGateway\VyshMarket.ApiGateway.csproj", "{F19C9806-BF23-58F0-8071-E114BD1E9AE4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VyshMarket.UnitTests", "tests\VyshMarket.UnitTests\VyshMarket.UnitTests.csproj", "{042EB426-E789-5A93-9D6F-498B867548FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DEEF8E2A-FB3C-5C55-AB2F-C4C094511CC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEEF8E2A-FB3C-5C55-AB2F-C4C094511CC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEEF8E2A-FB3C-5C55-AB2F-C4C094511CC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEEF8E2A-FB3C-5C55-AB2F-C4C094511CC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D3EDBDD-9022-5D30-9E6D-F004227DD875}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D3EDBDD-9022-5D30-9E6D-F004227DD875}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D3EDBDD-9022-5D30-9E6D-F004227DD875}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D3EDBDD-9022-5D30-9E6D-F004227DD875}.Release|Any CPU.Build.0 = Release|Any CPU
+		{476E7B31-A7D9-5D90-A06D-F9264AD1AA0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{476E7B31-A7D9-5D90-A06D-F9264AD1AA0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{476E7B31-A7D9-5D90-A06D-F9264AD1AA0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{476E7B31-A7D9-5D90-A06D-F9264AD1AA0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{682CE2D9-107D-5C06-B2FD-6BE22AAD2080}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{682CE2D9-107D-5C06-B2FD-6BE22AAD2080}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{682CE2D9-107D-5C06-B2FD-6BE22AAD2080}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{682CE2D9-107D-5C06-B2FD-6BE22AAD2080}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9BDEAC2-3B39-53B4-86B9-09FCDB762236}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9BDEAC2-3B39-53B4-86B9-09FCDB762236}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9BDEAC2-3B39-53B4-86B9-09FCDB762236}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9BDEAC2-3B39-53B4-86B9-09FCDB762236}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38FDB963-0A9F-5FAC-B6B2-B7FA76425E9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38FDB963-0A9F-5FAC-B6B2-B7FA76425E9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38FDB963-0A9F-5FAC-B6B2-B7FA76425E9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38FDB963-0A9F-5FAC-B6B2-B7FA76425E9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABB880F4-07FE-59BA-91A7-AEF782777327}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABB880F4-07FE-59BA-91A7-AEF782777327}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABB880F4-07FE-59BA-91A7-AEF782777327}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABB880F4-07FE-59BA-91A7-AEF782777327}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87279AE1-2457-500B-82C0-5F8E47764496}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87279AE1-2457-500B-82C0-5F8E47764496}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87279AE1-2457-500B-82C0-5F8E47764496}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87279AE1-2457-500B-82C0-5F8E47764496}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59D3F977-DEAE-54C2-A1EC-D144572514D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59D3F977-DEAE-54C2-A1EC-D144572514D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59D3F977-DEAE-54C2-A1EC-D144572514D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59D3F977-DEAE-54C2-A1EC-D144572514D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60245E26-3FBE-5A1B-900B-E015BB34593D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60245E26-3FBE-5A1B-900B-E015BB34593D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60245E26-3FBE-5A1B-900B-E015BB34593D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60245E26-3FBE-5A1B-900B-E015BB34593D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F19C9806-BF23-58F0-8071-E114BD1E9AE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F19C9806-BF23-58F0-8071-E114BD1E9AE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F19C9806-BF23-58F0-8071-E114BD1E9AE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F19C9806-BF23-58F0-8071-E114BD1E9AE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{042EB426-E789-5A93-9D6F-498B867548FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{042EB426-E789-5A93-9D6F-498B867548FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{042EB426-E789-5A93-9D6F-498B867548FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{042EB426-E789-5A93-9D6F-498B867548FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

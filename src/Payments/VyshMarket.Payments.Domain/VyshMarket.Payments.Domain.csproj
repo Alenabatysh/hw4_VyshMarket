@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>VyshMarket.Payments.Domain</AssemblyName>
+    <RootNamespace>VyshMarket.Payments.Domain</RootNamespace>
+  </PropertyGroup>
+</Project>

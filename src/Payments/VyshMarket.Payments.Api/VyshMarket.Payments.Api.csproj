@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../VyshMarket.Payments.Application/VyshMarket.Payments.Application.csproj" />
+    <ProjectReference Include="../VyshMarket.Payments.Infrastructure/VyshMarket.Payments.Infrastructure.csproj" />
+    <PackageReference Include="Swashbuckle.AspNetCore" />
+  </ItemGroup>
+</Project>

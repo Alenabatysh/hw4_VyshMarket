@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../VyshMarket.Orders.Domain/VyshMarket.Orders.Domain.csproj" />
+    <ProjectReference Include="../VyshMarket.Orders.Application/VyshMarket.Orders.Application.csproj" />
+    <ProjectReference Include="../../Shared/VyshMarket.Contracts/VyshMarket.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/VyshMarket.Messaging/VyshMarket.Messaging.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+  </ItemGroup>
+</Project>

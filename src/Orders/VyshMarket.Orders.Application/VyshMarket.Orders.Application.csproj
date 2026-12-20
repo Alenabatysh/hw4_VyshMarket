@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../VyshMarket.Orders.Domain/VyshMarket.Orders.Domain.csproj" />
+    <ProjectReference Include="../../Shared/VyshMarket.Contracts/VyshMarket.Contracts.csproj" />
+  </ItemGroup>
+</Project>
